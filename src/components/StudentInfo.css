@@ -1,0 +1,58 @@
+.student-info {
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+.student-info.light {
+  background: #f5f7fa;
+  color: #2d3748;
+}
+
+.student-info.dark {
+  background: #0f3460;
+  color: #e0e0e0;
+}
+
+.student-info h2 {
+  font-size: 24px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.info-container {
+  max-width: 800px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.info-container.light {
+  background: white;
+  color: #2d3748;
+}
+
+.info-container.dark {
+  background: #16213e;
+  color: #e0e0e0;
+}
+
+.info-row {
+  display: flex;
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-weight: 600;
+  width: 200px;
+  color: #667eea;
+}
+
+.info-value {
+  flex: 1;
+}

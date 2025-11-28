@@ -1,0 +1,69 @@
+.dashboard {
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+.dashboard.light {
+  background: #f5f7fa;
+  color: #2d3748;
+}
+
+.dashboard.dark {
+  background: #0f3460;
+  color: #e0e0e0;
+}
+
+.dashboard h2 {
+  font-size: 24px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+}
+
+.card {
+  padding: 25px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card.light {
+  background: white;
+  color: #2d3748;
+}
+
+.card.dark {
+  background: #16213e;
+  color: #e0e0e0;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.card-number {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 10px 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card p:last-child {
+  font-size: 14px;
+  opacity: 0.7;
+}
